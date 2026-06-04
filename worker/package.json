@@ -27,7 +27,7 @@
     "@typescript-eslint/parser": "^8.39.0",
     "@vitest/runner": "^3.2",
     "@vitest/snapshot": "^3.2",
-    "axios": "^1.11.0",
+    "axios": "^1.16.0",
     "dotenv": "^17.2.1",
     "eslint": "^8.57.0",
     "eslint-config-prettier": "^10.1.8",
@@ -36,7 +36,7 @@
     "prettier": "^3.6.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.8.3",
-    "vitest": "~3.2.0",
+    "vitest": "~4.1.0",
     "wrangler": "^4.27.0",
     "yarn": "^1.22.22",
     "zod-to-json-schema": "^3.24.6"
