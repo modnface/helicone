@@ -64,14 +64,14 @@
     "pg": "^8.11.3",
     "pg-promise": "^11.6.0",
     "posthog-node": "^4.0.1",
-    "protobufjs": "^7.4.0",
+    "protobufjs": "^8.6.4",
     "rate-limit-redis": "^4.2.0",
     "stripe": "17.7.0",
     "swagger-ui-express": "^5.0.0",
     "typescript": "^5.2.2",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "uuidv4": "^6.2.13",
-    "ws": "8.17.1",
+    "ws": "8.21.0",
     "zod": "^3.22.4"
   },
   "devDependencies": {
